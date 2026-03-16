@@ -1,0 +1,88 @@
+# ========================
+# Environment & Secrets
+# ========================
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.json
+
+# ========================
+# Python Cache & Bytecode
+# ========================
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# ========================
+# Virtual Environments
+# ========================
+venv/
+.venv/
+env/
+.env/
+ENV/
+virtualenv/
+
+# ========================
+# Distribution / Build
+# ========================
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+MANIFEST
+
+# ========================
+# Testing & Coverage
+# ========================
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.test.log
+
+# ========================
+# Logs & Temp Files
+# ========================
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# ========================
+# IDE / Editor Settings
+# ========================
+.vscode/
+.idea/
+*.suo
+*.user
+*.sublime-project
+*.sublime-workspace
+
+# ========================
+# OS-Generated Files
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ========================
+# Jupyter Notebooks
+# ========================
+.ipynb_checkpoints/
+*.ipynb
+
+# ========================
+# Package Managers
+# ========================
+pip-log.txt
+pip-delete-this-directory.txt
